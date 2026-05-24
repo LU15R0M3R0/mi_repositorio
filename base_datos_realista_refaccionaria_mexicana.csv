@@ -1,0 +1,151 @@
+﻿ID_Producto,Producto,Categoria,Marca,Modelo_Auto,Proveedor,Precio_Compra,Precio_Venta,Stock,Sucursal
+10000,Balatas,Frenos,Gates,Honda Civic,Distribuidora EDA,216,302,44,Rosarito
+10001,Cilindro Maestro,Frenos,NGK,Chevrolet Aveo,Refaccionaria Arboledas,1093,1704,53,Rosarito
+10002,Liquido de Frenos,Frenos,Brembo,Honda Civic,Master Autopartes,708,954,40,Rosarito
+10003,Discos,Frenos,Philips,Toyota Corolla,Master Autopartes,802,1144,40,Playas
+10004,Balatas,Frenos,NGK,Chevrolet Aveo,Distribuidora EDA,1157,1658,115,Tecate
+10005,Balatas,Frenos,Monroe,Chevrolet Aveo,Distribuidora EDA,2399,3497,85,Tecate
+10006,Liquido de Frenos,Frenos,Fram,Chevrolet Aveo,Grupo Morsa,1022,1557,133,Otay
+10007,Liquido de Frenos,Frenos,Philips,Toyota Corolla,Grupo Morsa,1680,2593,75,Tecate
+10008,Balatas,Frenos,Philips,Toyota Corolla,Refaccionaria Arboledas,481,704,10,Tecate
+10009,Balatas,Frenos,Philips,Ford Ranger,Grupo Morsa,2392,3253,18,Otay
+10010,Liquido de Frenos,Frenos,Bosch,Ford Ranger,Kabuto Autoparts,1773,2814,89,Rosarito
+10011,Discos,Frenos,Mobil,Honda Civic,Refaccionaria Arboledas,87,114,92,Playas
+10012,Cilindro Maestro,Frenos,Gates,Nissan Versa,Master Autopartes,2072,3043,36,Playas
+10013,Liquido de Frenos,Frenos,Bosch,Toyota Corolla,Distribuidora EDA,2074,3047,111,Tecate
+10014,Liquido de Frenos,Frenos,Denso,Nissan Versa,Kabuto Autoparts,1595,2309,66,Playas
+10015,Liquido de Frenos,Frenos,Philips,Nissan Versa,Grupo Morsa,1657,2464,57,Tijuana Centro
+10016,Balatas,Frenos,Monroe,Ford Ranger,Master Autopartes,156,203,59,Tecate
+10017,Balatas,Frenos,Gates,Nissan Versa,Distribuidora EDA,978,1337,57,Tecate
+10018,Balatas,Frenos,Monroe,Chevrolet Aveo,Distribuidora EDA,900,1418,88,Otay
+10019,Discos,Frenos,Bosch,Ford Ranger,Kabuto Autoparts,585,759,46,Playas
+10020,Liquido de Frenos,Frenos,Mobil,Ford Ranger,Distribuidora EDA,1198,1678,134,Tecate
+10021,Balatas,Frenos,LTH,Toyota Corolla,Nikko Autoparts,2197,2964,126,Otay
+10022,Liquido de Frenos,Frenos,Philips,Honda Civic,Nikko Autoparts,1913,2452,89,Tijuana Centro
+10023,Cilindro Maestro,Frenos,Brembo,Honda Civic,Grupo Morsa,1966,2852,100,Rosarito
+10024,Discos,Frenos,NGK,Nissan Versa,Kabuto Autoparts,290,432,120,Otay
+10025,Bomba de Agua,Motor,Denso,Toyota Corolla,Distribuidora EDA,2319,3310,89,Playas
+10026,Filtro de Aceite,Motor,Bosch,Nissan Versa,Grupo Morsa,589,909,134,Playas
+10027,Bomba de Agua,Motor,Monroe,Chevrolet Aveo,Master Autopartes,747,1040,7,Tecate
+10028,Bomba de Agua,Motor,Gates,Nissan Versa,Refaccionaria Arboledas,1518,2252,87,Tijuana Centro
+10029,Filtro de Aceite,Motor,Mobil,Toyota Corolla,Grupo Morsa,2471,3060,143,Rosarito
+10030,Bomba de Agua,Motor,Philips,Honda Civic,Kabuto Autoparts,691,880,28,Tijuana Centro
+10031,Filtro de Aceite,Motor,Monroe,Honda Civic,Kabuto Autoparts,1484,1974,54,Rosarito
+10032,Empaque de Cabeza,Motor,Bosch,Nissan Versa,Refaccionaria Arboledas,1860,2490,148,Playas
+10033,Filtro de Aceite,Motor,LTH,Ford Ranger,Nikko Autoparts,2040,2816,87,Rosarito
+10034,Banda de Distribución,Motor,NGK,Toyota Corolla,Grupo Morsa,1649,2502,29,Tijuana Centro
+10035,Filtro de Aceite,Motor,NGK,Nissan Versa,Grupo Morsa,327,489,123,Otay
+10036,Empaque de Cabeza,Motor,LTH,Nissan Versa,Master Autopartes,622,987,8,Otay
+10037,Empaque de Cabeza,Motor,Philips,Nissan Versa,Kabuto Autoparts,2149,2669,84,Tijuana Centro
+10038,Empaque de Cabeza,Motor,NGK,Ford Ranger,Kabuto Autoparts,2020,3089,126,Playas
+10039,Banda de Distribución,Motor,LTH,Chevrolet Aveo,Grupo Morsa,806,1274,62,Tijuana Centro
+10040,Filtro de Aceite,Motor,Gates,Chevrolet Aveo,Master Autopartes,263,410,13,Otay
+10041,Empaque de Cabeza,Motor,Brembo,Honda Civic,Master Autopartes,2248,3474,94,Playas
+10042,Empaque de Cabeza,Motor,Brembo,Honda Civic,Distribuidora EDA,271,390,23,Tijuana Centro
+10043,Bomba de Agua,Motor,Denso,Toyota Corolla,Kabuto Autoparts,167,255,146,Tecate
+10044,Empaque de Cabeza,Motor,NGK,Toyota Corolla,Grupo Morsa,1756,2140,91,Otay
+10045,Empaque de Cabeza,Motor,LTH,Nissan Versa,Grupo Morsa,1603,2272,48,Playas
+10046,Filtro de Aceite,Motor,LTH,Honda Civic,Distribuidora EDA,967,1360,21,Rosarito
+10047,Empaque de Cabeza,Motor,Fram,Ford Ranger,Kabuto Autoparts,756,957,111,Rosarito
+10048,Filtro de Aceite,Motor,Monroe,Nissan Versa,Refaccionaria Arboledas,195,265,27,Tecate
+10049,Bomba de Agua,Motor,Brembo,Chevrolet Aveo,Master Autopartes,187,241,127,Tijuana Centro
+10050,Terminal de Dirección,Suspensión,Monroe,Nissan Versa,Nikko Autoparts,1079,1390,75,Playas
+10051,Rótula,Suspensión,Mobil,Ford Ranger,Distribuidora EDA,1593,2232,147,Otay
+10052,Rótula,Suspensión,LTH,Chevrolet Aveo,Kabuto Autoparts,1843,2697,89,Otay
+10053,Terminal de Dirección,Suspensión,NGK,Nissan Versa,Kabuto Autoparts,2051,2902,44,Playas
+10054,Terminal de Dirección,Suspensión,Monroe,Chevrolet Aveo,Refaccionaria Arboledas,2033,2491,8,Rosarito
+10055,Rótula,Suspensión,Brembo,Honda Civic,Refaccionaria Arboledas,2011,2984,129,Playas
+10056,Terminal de Dirección,Suspensión,Mobil,Ford Ranger,Grupo Morsa,1419,1751,63,Tecate
+10057,Horquilla,Suspensión,Fram,Ford Ranger,Refaccionaria Arboledas,719,969,138,Tijuana Centro
+10058,Horquilla,Suspensión,Monroe,Chevrolet Aveo,Distribuidora EDA,1241,1840,81,Otay
+10059,Amortiguador,Suspensión,Denso,Chevrolet Aveo,Grupo Morsa,2014,2900,76,Tecate
+10060,Terminal de Dirección,Suspensión,NGK,Honda Civic,Nikko Autoparts,355,452,53,Tecate
+10061,Horquilla,Suspensión,Fram,Chevrolet Aveo,Distribuidora EDA,885,1405,119,Otay
+10062,Rótula,Suspensión,Denso,Nissan Versa,Distribuidora EDA,2081,2724,73,Playas
+10063,Amortiguador,Suspensión,Brembo,Nissan Versa,Distribuidora EDA,478,734,36,Otay
+10064,Horquilla,Suspensión,Denso,Chevrolet Aveo,Grupo Morsa,2323,3032,43,Tecate
+10065,Horquilla,Suspensión,Denso,Toyota Corolla,Distribuidora EDA,995,1464,17,Tijuana Centro
+10066,Amortiguador,Suspensión,Gates,Nissan Versa,Grupo Morsa,449,540,73,Otay
+10067,Amortiguador,Suspensión,Mobil,Nissan Versa,Kabuto Autoparts,2311,3408,61,Tijuana Centro
+10068,Horquilla,Suspensión,Mobil,Toyota Corolla,Nikko Autoparts,205,266,93,Tijuana Centro
+10069,Horquilla,Suspensión,LTH,Honda Civic,Refaccionaria Arboledas,705,1053,123,Tecate
+10070,Rótula,Suspensión,Philips,Honda Civic,Refaccionaria Arboledas,458,707,66,Otay
+10071,Rótula,Suspensión,Gates,Toyota Corolla,Grupo Morsa,1352,1834,79,Tecate
+10072,Rótula,Suspensión,Mobil,Chevrolet Aveo,Refaccionaria Arboledas,1687,2657,86,Rosarito
+10073,Horquilla,Suspensión,LTH,Honda Civic,Distribuidora EDA,1834,2315,59,Playas
+10074,Amortiguador,Suspensión,NGK,Ford Ranger,Refaccionaria Arboledas,288,375,98,Playas
+10075,Marcha,Eléctrico,Bosch,Honda Civic,Master Autopartes,381,474,46,Playas
+10076,Batería,Eléctrico,Brembo,Honda Civic,Grupo Morsa,1214,1859,83,Otay
+10077,Batería,Eléctrico,NGK,Nissan Versa,Master Autopartes,330,465,71,Rosarito
+10078,Marcha,Eléctrico,Denso,Honda Civic,Grupo Morsa,1443,2122,87,Tecate
+10079,Batería,Eléctrico,Brembo,Ford Ranger,Master Autopartes,1914,2428,56,Rosarito
+10080,Marcha,Eléctrico,Denso,Chevrolet Aveo,Master Autopartes,198,290,67,Playas
+10081,Batería,Eléctrico,LTH,Chevrolet Aveo,Grupo Morsa,473,572,92,Tecate
+10082,Marcha,Eléctrico,Denso,Ford Ranger,Grupo Morsa,295,463,86,Otay
+10083,Alternador,Eléctrico,Denso,Honda Civic,Refaccionaria Arboledas,612,817,43,Rosarito
+10084,Fusible,Eléctrico,Bosch,Chevrolet Aveo,Distribuidora EDA,488,671,45,Rosarito
+10085,Fusible,Eléctrico,Brembo,Nissan Versa,Grupo Morsa,1781,2670,36,Tecate
+10086,Fusible,Eléctrico,LTH,Ford Ranger,Refaccionaria Arboledas,748,1018,40,Rosarito
+10087,Batería,Eléctrico,Denso,Ford Ranger,Refaccionaria Arboledas,1953,2349,137,Rosarito
+10088,Alternador,Eléctrico,Philips,Nissan Versa,Grupo Morsa,854,1166,16,Tijuana Centro
+10089,Marcha,Eléctrico,Denso,Chevrolet Aveo,Grupo Morsa,528,748,7,Playas
+10090,Alternador,Eléctrico,Fram,Nissan Versa,Nikko Autoparts,2475,3016,81,Playas
+10091,Batería,Eléctrico,Bosch,Honda Civic,Distribuidora EDA,2249,3017,91,Playas
+10092,Batería,Eléctrico,Fram,Nissan Versa,Distribuidora EDA,292,413,131,Playas
+10093,Marcha,Eléctrico,Philips,Ford Ranger,Nikko Autoparts,496,617,88,Tecate
+10094,Marcha,Eléctrico,Bosch,Honda Civic,Kabuto Autoparts,985,1470,14,Playas
+10095,Alternador,Eléctrico,Fram,Honda Civic,Grupo Morsa,332,496,114,Otay
+10096,Batería,Eléctrico,NGK,Ford Ranger,Master Autopartes,2261,3497,103,Playas
+10097,Fusible,Eléctrico,Monroe,Honda Civic,Master Autopartes,1213,1885,27,Otay
+10098,Marcha,Eléctrico,Philips,Nissan Versa,Kabuto Autoparts,210,302,145,Tecate
+10099,Marcha,Eléctrico,Fram,Ford Ranger,Distribuidora EDA,519,715,26,Playas
+10100,Foco LED,Iluminación,Mobil,Chevrolet Aveo,Distribuidora EDA,94,142,71,Rosarito
+10101,Foco LED,Iluminación,Gates,Honda Civic,Master Autopartes,1137,1717,81,Tecate
+10102,Cuarto,Iluminación,Brembo,Nissan Versa,Refaccionaria Arboledas,112,155,50,Tecate
+10103,Faro Principal,Iluminación,Monroe,Chevrolet Aveo,Distribuidora EDA,2019,2941,48,Tecate
+10104,Cuarto,Iluminación,Monroe,Honda Civic,Distribuidora EDA,423,633,86,Playas
+10105,Foco LED,Iluminación,Fram,Ford Ranger,Refaccionaria Arboledas,2242,2925,26,Rosarito
+10106,Foco LED,Iluminación,Monroe,Nissan Versa,Kabuto Autoparts,206,312,48,Rosarito
+10107,Faro Principal,Iluminación,Gates,Toyota Corolla,Grupo Morsa,1147,1520,131,Tijuana Centro
+10108,Foco LED,Iluminación,Bosch,Honda Civic,Refaccionaria Arboledas,1037,1607,108,Tecate
+10109,Cuarto,Iluminación,NGK,Nissan Versa,Nikko Autoparts,198,272,42,Rosarito
+10110,Barra LED,Iluminación,Bosch,Nissan Versa,Distribuidora EDA,981,1424,105,Otay
+10111,Barra LED,Iluminación,Mobil,Chevrolet Aveo,Master Autopartes,840,1126,77,Tijuana Centro
+10112,Foco LED,Iluminación,Bosch,Ford Ranger,Grupo Morsa,2431,3177,51,Otay
+10113,Faro Principal,Iluminación,Mobil,Toyota Corolla,Kabuto Autoparts,657,927,81,Tecate
+10114,Cuarto,Iluminación,Brembo,Toyota Corolla,Refaccionaria Arboledas,1769,2820,6,Tijuana Centro
+10115,Barra LED,Iluminación,Mobil,Chevrolet Aveo,Nikko Autoparts,455,723,52,Rosarito
+10116,Foco LED,Iluminación,Fram,Honda Civic,Nikko Autoparts,1047,1556,97,Otay
+10117,Cuarto,Iluminación,Bosch,Chevrolet Aveo,Refaccionaria Arboledas,2097,2937,64,Tijuana Centro
+10118,Faro Principal,Iluminación,Philips,Chevrolet Aveo,Refaccionaria Arboledas,653,935,150,Otay
+10119,Barra LED,Iluminación,Monroe,Toyota Corolla,Refaccionaria Arboledas,1934,3069,143,Tecate
+10120,Cuarto,Iluminación,Monroe,Ford Ranger,Distribuidora EDA,2177,3149,48,Tijuana Centro
+10121,Cuarto,Iluminación,Fram,Honda Civic,Refaccionaria Arboledas,1482,2043,95,Tecate
+10122,Foco LED,Iluminación,Mobil,Ford Ranger,Grupo Morsa,257,404,26,Tijuana Centro
+10123,Cuarto,Iluminación,Denso,Nissan Versa,Refaccionaria Arboledas,1473,2329,41,Playas
+10124,Cuarto,Iluminación,Philips,Ford Ranger,Kabuto Autoparts,1461,2312,19,Tecate
+10125,Aditivo,Lubricantes,Denso,Honda Civic,Kabuto Autoparts,915,1223,53,Tecate
+10126,Aceite 10W40,Lubricantes,Philips,Honda Civic,Nikko Autoparts,2233,3356,84,Tecate
+10127,Aditivo,Lubricantes,Mobil,Ford Ranger,Distribuidora EDA,313,493,54,Tijuana Centro
+10128,Aditivo,Lubricantes,Brembo,Nissan Versa,Nikko Autoparts,910,1426,145,Otay
+10129,Aditivo,Lubricantes,Monroe,Chevrolet Aveo,Master Autopartes,2170,3282,106,Tijuana Centro
+10130,Aceite 5W30,Lubricantes,Philips,Honda Civic,Refaccionaria Arboledas,572,705,111,Tijuana Centro
+10131,Aceite 10W40,Lubricantes,Bosch,Toyota Corolla,Nikko Autoparts,290,351,84,Playas
+10132,Aditivo,Lubricantes,NGK,Ford Ranger,Kabuto Autoparts,1023,1436,104,Playas
+10133,Aceite 5W30,Lubricantes,Brembo,Toyota Corolla,Distribuidora EDA,748,1044,35,Rosarito
+10134,Anticongelante,Lubricantes,Brembo,Honda Civic,Master Autopartes,178,259,16,Otay
+10135,Aditivo,Lubricantes,Denso,Ford Ranger,Master Autopartes,786,1161,29,Playas
+10136,Aditivo,Lubricantes,Philips,Chevrolet Aveo,Nikko Autoparts,1930,3082,46,Tijuana Centro
+10137,Aceite 5W30,Lubricantes,Fram,Ford Ranger,Refaccionaria Arboledas,1555,2036,89,Playas
+10138,Aceite 10W40,Lubricantes,NGK,Honda Civic,Master Autopartes,1802,2559,23,Tijuana Centro
+10139,Anticongelante,Lubricantes,Mobil,Ford Ranger,Nikko Autoparts,903,1137,43,Tijuana Centro
+10140,Aditivo,Lubricantes,Monroe,Nissan Versa,Distribuidora EDA,2204,2781,51,Tijuana Centro
+10141,Aceite 10W40,Lubricantes,NGK,Chevrolet Aveo,Nikko Autoparts,188,281,82,Otay
+10142,Aceite 10W40,Lubricantes,Gates,Toyota Corolla,Distribuidora EDA,1203,1894,28,Tecate
+10143,Aditivo,Lubricantes,Denso,Nissan Versa,Refaccionaria Arboledas,618,964,88,Tecate
+10144,Aceite 10W40,Lubricantes,Brembo,Nissan Versa,Grupo Morsa,1775,2833,55,Playas
+10145,Anticongelante,Lubricantes,Monroe,Nissan Versa,Kabuto Autoparts,2236,2989,134,Tecate
+10146,Aditivo,Lubricantes,Bosch,Toyota Corolla,Nikko Autoparts,2133,2837,51,Tijuana Centro
+10147,Anticongelante,Lubricantes,NGK,Chevrolet Aveo,Refaccionaria Arboledas,1086,1518,84,Tecate
+10148,Aceite 10W40,Lubricantes,Brembo,Ford Ranger,Nikko Autoparts,1704,2477,75,Playas
+10149,Aceite 5W30,Lubricantes,Fram,Toyota Corolla,Master Autopartes,2119,2792,136,Otay
